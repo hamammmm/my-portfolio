@@ -45,9 +45,9 @@
                 </div>
 
                 <div class="home__social">
-                    <a href="" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                    <a href="" class="home__social-icon"><i class='bx bxl-behance' ></i></a>
-                    <a href="" class="home__social-icon"><i class='bx bxl-github' ></i></a>
+                    <!--==<a href="" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>-->
+                    <a href="https://www.instagram.com/5idki" class="home__social-icon"><i class='bx bxl-instagram' ></i></a>
+                    <a href="https://github.com/hamammmm" class="home__social-icon"><i class='bx bxl-github' ></i></a>
                 </div>
 
                 <div class="home__img">
@@ -174,11 +174,27 @@
                 <h2 class="section-title">Contact</h2>
 
                 <div class="contact__container bd-grid">
-                    <form action="" class="contact__form">
-                        <input type="text" placeholder="Name" class="contact__input">
-                        <input type="mail" placeholder="Email" class="contact__input">
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
-                        <input type="button" value="Sand" class="contact__button button">
+                    <form action="https://formsubmit.co/hammamalawdy9@gmail.com" method="POST" class="contact__form">
+
+                        <input type="text" name="name" placeholder="Name"
+                               class="contact__input" required>
+                    
+                        <input type="email" name="email" placeholder="Email"
+                               class="contact__input" required>
+                    
+                        <textarea name="message" placeholder="Your Message"
+                                  cols="0" rows="10"
+                                  class="contact__input" required></textarea>
+                    
+                        <input type="hidden" name="_subject"
+                               value="New message from my portfolio">
+                    
+                        <input type="hidden" name="_captcha" value="true">
+                    
+                        <button type="submit" class="contact__button button">
+                            Send
+                        </button>
+                    
                     </form>
                 </div>
             </section>
@@ -186,10 +202,10 @@
 
         <!--===== FOOTER =====-->
         <footer class="footer">
-            <p class="footer__title">Marlon</p>
+            <p class="footer__title">Hammam</p>
             <div class="footer__social">
                 <a href="#" class="footer__icon"><i class='bx bxl-facebook' ></i></a>
-                <a href="#" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
+                <a href="https://www.instagram.com/5idki/?hl=ar" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
                 <a href="#" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
             </div>
             <p class="footer__copy">&#169; Bedimcode. All rigths reserved</p>
